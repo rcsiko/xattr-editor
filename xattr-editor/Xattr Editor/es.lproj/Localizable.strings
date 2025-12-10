@@ -1,0 +1,15 @@
+/* 
+  Localizable.strings
+  Xattr Editor
+
+  Spanish localization
+*/
+
+/* Error messages */
+"error_code" = "Código de error: %d";
+"error_title" = "Error";
+
+/* Add attribute dialog */
+"add_attribute_title" = "Nombre del atributo extendido:";
+"ok" = "Aceptar";
+"cancel" = "Cancelar";

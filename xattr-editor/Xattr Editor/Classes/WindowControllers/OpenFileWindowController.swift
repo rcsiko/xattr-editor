@@ -16,8 +16,4 @@ class OpenFileWindowController: NSWindowController {
             dragView.dropCallback = openCallback
         }
     }
-
-    override func windowDidLoad() {
-        super.windowDidLoad()
-    }
 }

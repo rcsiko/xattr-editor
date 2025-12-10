@@ -15,7 +15,7 @@ extension NSPasteboard.PasteboardType {
         } else {
             return NSPasteboard.PasteboardType(kUTTypeFileURL as String)
         }
-    } ()
+    }()
 }
 
 class DragDestinationView: NSView {

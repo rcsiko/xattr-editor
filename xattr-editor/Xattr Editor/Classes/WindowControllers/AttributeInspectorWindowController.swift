@@ -66,7 +66,7 @@ class AttributeInspectorWindowController: NSWindowController {
 
     func showErrorModal(_ error: NSError) {
         let alert = NSAlert()
-        alert.messageText = "Error code: \(error.code)"
+        alert.messageText = String(format: NSLocalizedString("error_code", comment: "Error code message"), error.code)
         alert.informativeText = error.domain
         alert.alertStyle = .critical
         alert.runModal()
@@ -102,9 +102,9 @@ class AttributeInspectorWindowController: NSWindowController {
         guard let url = fileURL else { return }
 
         let alert = NSAlert()
-        alert.messageText = "Extended attribute name:"
-        alert.addButton(withTitle: "Ok")
-        alert.addButton(withTitle: "Cancel")
+        alert.messageText = NSLocalizedString("add_attribute_title", comment: "Add attribute dialog title")
+        alert.addButton(withTitle: NSLocalizedString("ok", comment: "Ok button"))
+        alert.addButton(withTitle: NSLocalizedString("cancel", comment: "Cancel button"))
 
         let inputField = NSTextField(frame: NSRect(x: 0, y: 0, width: 200, height: 24))
         inputField.bezelStyle = .roundedBezel
