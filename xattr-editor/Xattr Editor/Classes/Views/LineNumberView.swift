@@ -10,10 +10,9 @@
 import Cocoa
 
 class LineNumberView: NSRulerView {
-
     var font: NSFont! {
         didSet {
-            self.needsDisplay = true
+            needsDisplay = true
         }
     }
 
@@ -30,22 +29,22 @@ class LineNumberView: NSRulerView {
         ruleThickness = 35
     }
 
-    required init(coder: NSCoder) {
+    @available(*, unavailable)
+    required init(coder _: NSCoder) {
         fatalError("init(coder:) has not been implemented")
     }
 
     func draw(lineNumber: String, textView: NSTextView, rect: CGRect) {
-        let relativePoint = self.convert(NSPoint.zero, from: textView)
+        let relativePoint = convert(NSPoint.zero, from: textView)
         let attributedString = NSAttributedString(string: lineNumber, attributes: lineNumberAttributes)
-        let offsetX = self.bounds.width - attributedString.size().width - 8
+        let offsetX = bounds.width - attributedString.size().width - 8
         attributedString.draw(at: NSPoint(x: offsetX, y: relativePoint.y + rect.minY))
     }
 
-    override func drawHashMarksAndLabels(in rect: NSRect) {
-
-        guard let textView = self.clientView as? NSTextView,
-                let layoutManager = textView.layoutManager,
-                let textContainer = textView.textContainer
+    override func drawHashMarksAndLabels(in _: NSRect) {
+        guard let textView = clientView as? NSTextView,
+              let layoutManager = textView.layoutManager,
+              let textContainer = textView.textContainer
         else {
             return
         }
@@ -55,12 +54,11 @@ class LineNumberView: NSRulerView {
 
         // The line number for the first visible line
         let range = Range(NSRange(location: 0, length: firstVisibleGlyphCharacterIndex), in: textView.string)!
-        var lineNumberCounter = textView.string[range.lowerBound..<range.upperBound].components(separatedBy: "\n").count
+        var lineNumberCounter = textView.string[range.lowerBound ..< range.upperBound].components(separatedBy: "\n").count
         var glyphIndexForStringLine = visibleGlyphRange.location
 
         // Go through the text line by line
         while glyphIndexForStringLine < NSMaxRange(visibleGlyphRange) {
-
             guard let str = textView.string as NSString? else { return }
 
             // Range of current line in the string.
@@ -73,7 +71,6 @@ class LineNumberView: NSRulerView {
             var glyphLineCount = 0
 
             while glyphIndexForGlyphLine < NSMaxRange(glyphRangeForStringLine) {
-
                 // See if the current line in the string spread across
                 // several lines of glyphs
                 var effectiveRange = NSRange(location: 0, length: 0)
@@ -84,7 +81,7 @@ class LineNumberView: NSRulerView {
                                                               effectiveRange: &effectiveRange,
                                                               withoutAdditionalLayout: true)
 
-                let lineNumber = (glyphLineCount > 0 ? "-" :  "\(lineNumberCounter)")
+                let lineNumber = (glyphLineCount > 0 ? "-" : "\(lineNumberCounter)")
                 draw(lineNumber: lineNumber, textView: textView, rect: lineRect)
 
                 glyphLineCount += 1
