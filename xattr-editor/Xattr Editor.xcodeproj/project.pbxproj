@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		118101C2212FEC4200B0BDEF /* NSTextView+LineNumber.swift in Sources */ = {isa = PBXBuildFile; fileRef = 118101C1212FEC4200B0BDEF /* NSTextView+LineNumber.swift */; };
 		118101C4212FEC7200B0BDEF /* LineNumberView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 118101C3212FEC7200B0BDEF /* LineNumberView.swift */; };
+		47CD50BB40FE331F673DB858 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 09FEBBDB493296B625F15386 /* Localizable.strings */; };
 		A101B0121E35FFF500C432C6 /* DragDestinationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A101B0111E35FFF500C432C6 /* DragDestinationView.swift */; };
 		FB8A8B0D1E336D0800908B25 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FB8A8B0C1E336D0800908B25 /* Assets.xcassets */; };
 		FB8A8B101E336D0800908B25 /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = FB8A8B0E1E336D0800908B25 /* MainMenu.xib */; };
@@ -26,6 +27,7 @@
 		118101C1212FEC4200B0BDEF /* NSTextView+LineNumber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NSTextView+LineNumber.swift"; sourceTree = "<group>"; };
 		118101C3212FEC7200B0BDEF /* LineNumberView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineNumberView.swift; sourceTree = "<group>"; };
 		A101B0111E35FFF500C432C6 /* DragDestinationView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DragDestinationView.swift; sourceTree = "<group>"; };
+		EC29F5F764AA19394D28F707 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
 		FB8A8B071E336D0800908B25 /* Xattr Editor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Xattr Editor.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		FB8A8B0C1E336D0800908B25 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		FB8A8B0F1E336D0800908B25 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MainMenu.xib; sourceTree = "<group>"; };
@@ -72,6 +74,7 @@
 			children = (
 				FBC0D2BF1E34BA6100A3E79B /* Classes */,
 				FB8A8B0C1E336D0800908B25 /* Assets.xcassets */,
+				09FEBBDB493296B625F15386 /* Localizable.strings */,
 				FB8A8B0E1E336D0800908B25 /* MainMenu.xib */,
 				FB8A8B111E336D0800908B25 /* Info.plist */,
 			);
@@ -180,7 +183,6 @@
 			knownRegions = (
 				en,
 				Base,
-				es,
 			);
 			mainGroup = FB8A8AFE1E336D0800908B25;
 			productRefGroup = FB8A8B081E336D0800908B25 /* Products */;
@@ -200,6 +202,7 @@
 				FBC0D2CE1E34BA6100A3E79B /* AttributeInspectorWindow.xib in Resources */,
 				FBC0D2D01E34BA6100A3E79B /* OpenFileWindow.xib in Resources */,
 				FB8A8B0D1E336D0800908B25 /* Assets.xcassets in Resources */,
+				47CD50BB40FE331F673DB858 /* Localizable.strings in Resources */,
 				FB8A8B101E336D0800908B25 /* MainMenu.xib in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -248,6 +251,14 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXVariantGroup section */
+		09FEBBDB493296B625F15386 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				EC29F5F764AA19394D28F707 /* en */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
 		FB8A8B0E1E336D0800908B25 /* MainMenu.xib */ = {
 			isa = PBXVariantGroup;
 			children = (
