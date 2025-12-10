@@ -2,4 +2,4 @@
 
 Simple GUI application to view/edit extended file attributes on macOS.
 
-![App](images/App.png)
+![App](Images/App.png)
